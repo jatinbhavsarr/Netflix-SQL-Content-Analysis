@@ -1,4 +1,5 @@
 # 🎬 Netflix Real-Time Content SQL Analysis
+![Background Image](https://github.com/MadhurDwivedi/Netflix_Real_Time_Content_SQL_Analysis/blob/main/Background%20Image.jfif)
 ## 📌 Project Objective
 The objective of this project is to analyze Netflix content data using SQL to understand content distribution, viewer trends, genre composition, country-wise production, and content characteristics.
 
